@@ -1,0 +1,5 @@
+bucket = "<replace-with-bucket-name>"
+key = "django-aws-app/terraform.tfstate"
+region = "us-east-1"
+dynamodb_table = "<replace-with-table-name>"
+encrypt = "true"

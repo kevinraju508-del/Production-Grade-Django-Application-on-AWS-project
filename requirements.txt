@@ -1,0 +1,7 @@
+Django>=4.2
+gunicorn
+psycopg2-binary
+whitenoise
+boto3
+django-storages
+djangorestframework

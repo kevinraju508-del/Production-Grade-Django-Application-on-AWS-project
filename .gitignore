@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+env/
+build/
+dist/
+*.sqlite3
+media/
+staticfiles/
+.DS_Store
+node_modules/
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.log
